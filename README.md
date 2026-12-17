@@ -1,1 +1,1 @@
-# suyash-ssc-papers
+# Suyash-SSC-Papers
